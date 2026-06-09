@@ -1,0 +1,36 @@
+All these programs are made by : Mohit Khatak
+Support our work at : https://www.youtube.com/@binarycup
+------------------------------------------------
+------------------------------------------------
+
+
+
+It contains following applications :
+1. Advance youtube playlist downloader
+2. Full playlist downloader
+3. Youtube video downloader
+4. Notepad in which you can change background
+5. Tic tac toe game
+------------------------------------------------
+------------------------------------------------
+
+
+
+How to use applications : 
+1. Let's us suppose you want to use notepad, open notepad folder, you will find notepad_windows.exe
+2. Double click on it, a black window will open, wait a while, real notepad window will open
+
+3. If you want to use tic tac toe, open tic_tac_toe folder, double click on tic_tac_toe.exe, enjoy the application
+
+4. If you want to download youtube video
+	4A. First copy video link from youtube
+	4B. in same way open video_downloader folder, double click on video_downloader.exe
+	4C. Paste video link
+	4D. type path eg.= C://Youtube_Download, it doesn't matter, whether this folder exists or not, it will automatically create that folder
+	4E. enter 18 for 360p quality, enter 22 for 720p quality
+	4F. All done, wait for download to complete, when download is complete window will automatically close
+	4G. Open the folder which you provided in path, you will find your video
+
+5. In same way you can use playlist downloader and advance playlist downloader
+6. You may find advance palylist downloader difficult to use
+7. Don't worry whatsapp me on : +918950097115
